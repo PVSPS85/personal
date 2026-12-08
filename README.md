@@ -8,7 +8,7 @@ This repository contains C and C++ practice programs, structured cleanly by doma
 personal/
 ├── c/
 │   ├── basics/              # Foundational C programs (strings, pointers, records, math)
-│   ├── data-structures/     # Stacks, queues, linked lists, expression conversion/evaluation
+│   ├── data-structures/ linked-list   # Stacks, queues, linked lists, expression conversion/evaluation
 │   ├── algorithms/          # Sorting and searching algorithms
 │   └── practice/            # Additional practice exercises and problem sets
 ├── cpp/
